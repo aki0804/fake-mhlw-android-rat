@@ -29,7 +29,6 @@ DeepSeekの設定は存在しますが、AI設定の消費・API通信・利用�
 
 ## 追加資料（2026年12月4日更新）
 
-- [Zenn向け技術記事の原稿](articles/fake-mhlw-android-rat-analysis.md)
 - [本体の構成図](reports/MALWARE_ARCHITECTURE.md)
 - [DeepSeek関連の調査](reports/AI_ANALYSIS.md)
 - [用途不明120資産の検査](reports/RESOURCE_ANALYSIS.md)
