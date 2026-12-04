@@ -1,0 +1,61 @@
+{
+  "source": "outputs/第5次最終解析/COVERAGE_REPORT.md; evidence/baseline.json; evidence/go5-index.json; evidence/jni5-coverage.json; evidence/dex5-classification.json",
+  "observed_date": "2026-12-03",
+  "go": {
+    "entry_count": 29628,
+    "types": 8030,
+    "itabs": 462,
+    "itab_slots": 1041,
+    "reassessed": 25676,
+    "previous_unclassified": 24220,
+    "final_unclassified": 5154,
+    "previous_close_read": 20,
+    "final_close_read": 32,
+    "final_ida_starts": 15413,
+    "go_ida_common_starts": 15292,
+    "classification": {
+      "runtime": 1637,
+      "standard_library": 1483,
+      "standard_library_analogue": 4,
+      "compiler_generated": 811,
+      "compiler_wrapper": 447,
+      "standard_unit_candidate": 8759,
+      "external_unit_candidate": 340,
+      "main_generated_support": 5432,
+      "main_unit_unresolved": 5539,
+      "application_strong": 22,
+      "unclassified": 5154
+    }
+  },
+  "jni": {
+    "classes": 88,
+    "registered": 2072,
+    "previous_unresolved": 1473,
+    "additional_classified": 482,
+    "final_classified": 1081,
+    "final_internal_partial_or_better": 766,
+    "final_individual_detail": 107,
+    "final_unresolved": 991
+  },
+  "dex": {
+    "primary_dex": 6,
+    "classes": 15802,
+    "method_definitions": 105207,
+    "z_namespace_classes": 2905,
+    "z_app_associated": 472,
+    "z_library_family": 580,
+    "z_generated_shape": 221,
+    "z_unresolved": 1632
+  },
+  "assets": {
+    "zip_members": 2746,
+    "previous_unknown": 120,
+    "individually_evaluated": 120,
+    "purpose_confirmed": 0
+  },
+  "notes": [
+    "Counts refer to different units and depths of examination.",
+    "Classification and source-level identification are not equivalent.",
+    "No execution or victim endpoint records."
+  ]
+}

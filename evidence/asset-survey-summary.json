@@ -1,0 +1,43 @@
+{
+  "source": "outputs/第5次最終解析/resource_analysis/REPORT.md; tests/assets-independent.json",
+  "total": 120,
+  "distinct_sha256": 120,
+  "purpose_confirmed": 0,
+  "distribution": [
+    {
+      "layer": "submitted_outer",
+      "root": 10,
+      "assets": 5,
+      "total_bytes": 13422
+    },
+    {
+      "layer": "observed_outer",
+      "root": 57,
+      "assets": 3,
+      "total_bytes": 57116
+    },
+    {
+      "layer": "inner",
+      "root": 45,
+      "assets": 0,
+      "total_bytes": 39688
+    }
+  ],
+  "magika_unknown": 120,
+  "libmagic_generic_binary": 119,
+  "libmagic_zlib_candidate": 1,
+  "zlib_candidate_locations": 104,
+  "verified_zlib_streams": 0,
+  "entropy_bits_per_byte": {
+    "min": 6.3417,
+    "max": 7.9154
+  },
+  "comparison_central_90_percent_count": 106,
+  "exact_matches_in_benign_apks": 0,
+  "benign_reference_apks": 5,
+  "benign_reference_members": 4836,
+  "notes": [
+    "Unknown does not imply malicious, encrypted, unused or randomly generated.",
+    "Dynamic and indirect references remain possible."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": "outputs/第5次最終解析/tests/detection-final.json; DETECTION_VALIDATION.md; FINAL_REVIEW.md",
+  "rule_count": 8,
+  "original_rule_sha256": "ba21956811116a221334465e32cd36f87ded9d132febff62fdcdde581612a88f",
+  "public_lf_normalized_rule_sha256": "5357e0935d245688ba54ecd8f8f62c2060b497b787236b7c9be6950ff4926e13",
+  "engines": [
+    "4.5.4",
+    "4.5.5"
+  ],
+  "baseline_rows": 44,
+  "baseline_distinct": 42,
+  "unique_inputs": 168,
+  "positive_unique": 8,
+  "negative_unique": 160,
+  "expected_matches": 168,
+  "independent_compiled_rule_inputs": 12,
+  "independent_artifact_rescan": 158,
+  "notes": [
+    "Negative inputs include unresolved resources; they are not all confirmed benign.",
+    "Counts are reported by the supplied research archive; the raw input files are not distributed."
+  ]
+}

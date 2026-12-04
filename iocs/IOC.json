@@ -4,412 +4,530 @@
     "value": "42b384d5602b6b0181f024018850e1a01314c30f6ad68c86749fc0fb0e9e1c94",
     "related_sha256": "42b384d5602b6b0181f024018850e1a01314c30f6ad68c86749fc0fb0e9e1c94",
     "confidence": "高",
-    "context": "手元の第1段APK"
+    "context": "手元の第1段APK",
+    "observed_utc": "2026-12-03T08:32:58.0412783Z",
+    "archive_source": "samples/stage1.apk"
   },
   {
     "type": "sha256",
     "value": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "高",
-    "context": "公開配布時に取得した第1段APK"
+    "context": "公開配布時に取得した第1段APK",
+    "observed_utc": "2026-12-03T08:38:18.541079+00:00",
+    "archive_source": "samples/distribution-b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386.apk"
   },
   {
     "type": "sha256",
     "value": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "共通の第2段APK"
+    "context": "共通の第2段APK",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/stage2.apk"
   },
   {
     "type": "sha1",
     "value": "dbb0a6de892d77893b80de829117ee6009b72aac",
     "related_sha256": "42b384d5602b6b0181f024018850e1a01314c30f6ad68c86749fc0fb0e9e1c94",
     "confidence": "高",
-    "context": "原本の台帳照合用。SHA-256を併用"
+    "context": "原本の台帳照合用。SHA-256を併用",
+    "observed_utc": "2026-12-03T08:32:58.0412783Z",
+    "archive_source": "evidence/original.json"
   },
   {
     "type": "md5",
     "value": "30c7611cfdcbf835f23e2541d380db38",
     "related_sha256": "42b384d5602b6b0181f024018850e1a01314c30f6ad68c86749fc0fb0e9e1c94",
     "confidence": "高",
-    "context": "原本の台帳照合用。SHA-256を併用"
+    "context": "原本の台帳照合用。SHA-256を併用",
+    "observed_utc": "2026-12-03T08:32:58.0412783Z",
+    "archive_source": "evidence/original.json"
   },
   {
     "type": "sha256",
     "value": "f35b821ce1789ffcf52ceb64d77bd096c852e015910cefaa2e46228078b68049",
     "related_sha256": "42b384d5602b6b0181f024018850e1a01314c30f6ad68c86749fc0fb0e9e1c94",
     "confidence": "高",
-    "context": "第1段表層DEX"
+    "context": "第1段表層DEX",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/stage1-classes.dex"
   },
   {
     "type": "sha256",
     "value": "8539a335d9a2ace1ab53e038f4b46c802b78728040465a5240cece3ca489f3b2",
     "related_sha256": "42b384d5602b6b0181f024018850e1a01314c30f6ad68c86749fc0fb0e9e1c94",
     "confidence": "高",
-    "context": "第1段内部DEX"
+    "context": "第1段内部DEX",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/stage1-internal.dex"
   },
   {
     "type": "sha256",
     "value": "34917207bda7dd409b688d338ef0bf53cbfa7ac485b3307e22acb84591f87cd6",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "第2段表層DEX"
+    "context": "第2段表層DEX",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/stage2-classes.dex"
   },
   {
     "type": "sha256",
     "value": "a56c580c64b6569cc6c87a813f9cb2d1745ac325895c5863f22011b79d3c1168",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "第3段主DEX"
+    "context": "第3段主DEX",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/stage3-body.dex"
   },
   {
     "type": "sha256",
     "value": "c4c96d996cd3c7cad68b07d9fd89ab60201bd7269e11bdd62ae989163e79280f",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "第3段副DEX"
+    "context": "第3段副DEX",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/stage3-body2.dex"
   },
   {
     "type": "component_sha256",
     "value": "6ef470195732f6caa5fd26ac268a212fb8d9ede9fe1e602c48a9fc9baba1357d",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "文脈依存",
-    "context": "libdxs.soの同一性。汎用部品を単独で悪性認定しない"
+    "context": "libdxs.soの同一性。汎用部品を単独で悪性認定しない",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/native/arm64-v8a/libdxs.so"
   },
   {
     "type": "component_sha256",
     "value": "a355f6d99ee83130ddba5a566134c3748d958f59557dd6eae34826ad21567cae",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "文脈依存",
-    "context": "libnmcl.soの同一性。汎用部品を単独で悪性認定しない"
+    "context": "libnmcl.soの同一性。汎用部品を単独で悪性認定しない",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/native/arm64-v8a/libnmcl.so"
   },
   {
     "type": "component_sha256",
     "value": "30664ece4e30b6733ce64357d8c7fe8e7016844ea2635233255f3fac938d6c19",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "文脈依存",
-    "context": "libnmmqa.soの同一性。汎用部品を単独で悪性認定しない"
+    "context": "libnmmqa.soの同一性。汎用部品を単独で悪性認定しない",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/native/arm64-v8a/libnmmqa.so"
   },
   {
     "type": "component_sha256",
     "value": "cfee76ec4317473dd84bc05c76dc2477687315d5ca664faa55f4c929a1a12370",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "文脈依存",
-    "context": "libmedia_codec.soの同一性。汎用部品を単独で悪性認定しない"
+    "context": "libmedia_codec.soの同一性。汎用部品を単独で悪性認定しない",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/native/arm64-v8a/libmedia_codec.so"
   },
   {
     "type": "component_sha256",
     "value": "e16025c232d4d6518dcc0ebbb517343a7e26a8114803708acc036c19b4dea8fb",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "文脈依存",
-    "context": "libnauth.soの同一性。汎用部品を単独で悪性認定しない"
+    "context": "libnauth.soの同一性。汎用部品を単独で悪性認定しない",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/native/arm64-v8a/libnauth.so"
   },
   {
     "type": "component_sha256",
     "value": "0c4c17fe638c89029de3db4bcef521bc2298726c4aff5971c035ee3eaac48a71",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "文脈依存",
-    "context": "libspake2.soの同一性。汎用部品を単独で悪性認定しない"
+    "context": "libspake2.soの同一性。汎用部品を単独で悪性認定しない",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "samples/native/arm64-v8a/libspake2.so"
   },
   {
     "type": "android_package",
     "value": "com.eqcgy.ryefmdsp",
     "related_sha256": "42b384d5602b6b0181f024018850e1a01314c30f6ad68c86749fc0fb0e9e1c94",
     "confidence": "高",
-    "context": "手元の外殻。署名・時刻と照合"
+    "context": "手元の外殻。署名・時刻と照合",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/stage1-manifest.json#0x3a28644"
   },
   {
     "type": "android_package",
     "value": "com.coefbb.vzelyknx",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "高",
-    "context": "比較外殻。署名・時刻と照合"
+    "context": "比較外殻。署名・時刻と照合",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/distribution-manifest.json#0x34e415c"
   },
   {
     "type": "android_package",
     "value": "com.boltsw.dot2z.flow",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "共通第2段。署名・時刻と照合"
+    "context": "共通第2段。署名・時刻と照合",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/stage2-manifest.json#0xfc118"
   },
   {
     "type": "apk_signer_sha256",
     "value": "c081890cf2a1adf13e56d7b50a4f3d8edb35b7c46d6ccc732dd997b7e433be1d",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "3 APKに共通する署名。運営者の身元は未確認"
+    "context": "3 APKに共通する署名。運営者の身元は未確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/signature-verification.txt"
   },
   {
     "type": "domain",
     "value": "rainbowlodges[.]com",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "高",
-    "context": "配布ページの直接観測"
+    "context": "配布ページの直接観測",
+    "observed_utc": "2026-12-03T08:35:34.307331+00:00",
+    "archive_source": "network/observations.json#root_https"
   },
   {
     "type": "url",
     "value": "hxxps://rainbowlodges[.]com/",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "高",
-    "context": "配布入口。観測日時に限定"
+    "context": "配布入口。観測日時に限定",
+    "observed_utc": "2026-12-03T08:35:34.307331+00:00",
+    "archive_source": "network/observations.json#root_https"
   },
   {
     "type": "url",
     "value": "hxxps://rainbowlodges[.]com/p2.html",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "高",
-    "context": "誘導ページ。観測日時に限定"
+    "context": "誘導ページ。観測日時に限定",
+    "observed_utc": "2026-12-03T08:37:52.274399+00:00",
+    "archive_source": "network/public_pages.json"
   },
   {
     "type": "url",
     "value": "hxxps://iuttzqmbf366lxgjlr3ucq7dte0gahzs[.]lambda-url[.]ap-northeast-1[.]on[.]aws/mhlw",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "高",
-    "context": "配布転送先。観測日時に限定。アクセスしないこと"
+    "context": "配布転送先。観測日時に限定。アクセスしないこと",
+    "observed_utc": "2026-12-03T08:37:52.274399+00:00",
+    "archive_source": "network/download_observation.json"
   },
   {
     "type": "url",
     "value": "hxxps://4532sdp5ze3p4ru[.]s3[.]ap-northeast-1[.]amazonaws[.]com/mhlw.apk",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "高",
-    "context": "配布APKの観測記録。アクセスしないこと"
+    "context": "配布APKの観測記録。アクセスしないこと",
+    "observed_utc": "2026-12-03T08:38:18.541079+00:00",
+    "archive_source": "network/public_object.json"
   },
   {
     "type": "ipv4",
     "value": "43[.]167[.]86[.]52",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "文脈依存",
-    "context": "配布ホストの観測時Aレコード・TLS接続先。IP単独で遮断しない"
+    "context": "配布ホストの観測時Aレコード・TLS接続先。IP単独で遮断しない",
+    "observed_utc": "2026-12-03T08:35:34.312212+00:00",
+    "archive_source": "network/observations.json#tls"
   },
   {
     "type": "tls_leaf_sha256",
     "value": "ae511136debaa28b8690c5d5d11dc710fd3b7a24aa95a9e731e1e2554a6b724f",
     "related_sha256": "b844d61544c17aed1748d7477d2897c71ec25f2e4eab0a10311d2526fe5e4386",
     "confidence": "文脈依存",
-    "context": "観測時の配布TLS。SAN共有と証明書更新に注意"
+    "context": "観測時の配布TLS。SAN共有と証明書更新に注意",
+    "observed_utc": "2026-12-03T08:35:34.312212+00:00",
+    "archive_source": "network/distribution_leaf.der"
   },
   {
     "type": "domain",
     "value": "api[.]globalgamingplatform[.]com",
     "related_sha256": "8539a335d9a2ace1ab53e038f4b46c802b78728040465a5240cece3ca489f3b2",
     "confidence": "高",
-    "context": "統計通信の静的参照。端末からの到達は未観測"
+    "context": "統計通信の静的参照。端末からの到達は未観測",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/network-static.json#uses"
   },
   {
     "type": "FCM_project_id",
     "value": "suitesr",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "FCM構成識別子。共有ドメインと区別"
+    "context": "FCM構成識別子。共有ドメインと区別",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/network-static.json#config"
   },
   {
     "type": "FCM_sender_id",
     "value": "190858927857",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "FCM構成識別子。共有ドメインと区別"
+    "context": "FCM構成識別子。共有ドメインと区別",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/network-static.json#config"
   },
   {
     "type": "FCM_application_id",
     "value": "1:190858927857:android:f42651a7dd7f92b58dd350",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "FCM構成識別子。共有ドメインと区別"
+    "context": "FCM構成識別子。共有ドメインと区別",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/network-static.json#config"
   },
   {
     "type": "android_service",
     "value": "com.boltsw.dot2z.flow.service.DataProcessModule",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "高",
-    "context": "アクセシビリティサービス。実際の有効化は別途確認"
+    "context": "アクセシビリティサービス。実際の有効化は別途確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/stage2-manifest.json"
   },
   {
     "type": "candidate_app_private_path",
     "value": "shared_prefs/cipher_upload.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "静的に支持",
-    "context": "私有ストア候補。実在と外部受領は未確認"
+    "context": "私有ストア候補。実在と外部受領は未確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/dex-sensitive-flows.json"
   },
   {
     "type": "preference_key",
     "value": "last_cipher_data",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "静的に支持",
-    "context": "cipher_upload 内の採取・状態記録。内容に機密が含まれ得る"
+    "context": "cipher_upload 内の採取・状態記録。内容に機密が含まれ得る",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/dex-sensitive-flows.json"
   },
   {
     "type": "preference_key",
     "value": "last_cipher_ts",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "静的に支持",
-    "context": "cipher_upload 内の採取・状態記録。内容に機密が含まれ得る"
+    "context": "cipher_upload 内の採取・状態記録。内容に機密が含まれ得る",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/dex-sensitive-flows.json"
   },
   {
     "type": "preference_key",
     "value": "last_cipher_uploaded",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "静的に支持",
-    "context": "cipher_upload 内の採取・状態記録。内容に機密が含まれ得る"
+    "context": "cipher_upload 内の採取・状態記録。内容に機密が含まれ得る",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/dex-sensitive-flows.json"
   },
   {
     "type": "candidate_path",
     "value": "/data/local/tmp/dxs",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "限定的",
-    "context": "静的文字列。実端末で生成・残存未確認"
+    "context": "静的文字列。実端末で生成・残存未確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/native-elf.json"
   },
   {
     "type": "candidate_path",
     "value": "/data/local/tmp/tpx",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "限定的",
-    "context": "静的文字列。実端末で生成・残存未確認"
+    "context": "静的文字列。実端末で生成・残存未確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/native-elf.json"
   },
   {
     "type": "candidate_path",
     "value": "/data/local/tmp/dxs.log",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "限定的",
-    "context": "静的文字列。実端末で生成・残存未確認"
+    "context": "静的文字列。実端末で生成・残存未確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/native-elf.json"
   },
   {
     "type": "candidate_path",
     "value": "/data/local/tmp/dxs.port",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "限定的",
-    "context": "静的文字列。実端末で生成・残存未確認"
+    "context": "静的文字列。実端末で生成・残存未確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/native-elf.json"
   },
   {
     "type": "candidate_path",
     "value": "/data/local/tmp/adb_debug_port",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "限定的",
-    "context": "静的文字列。実端末で生成・残存未確認"
+    "context": "静的文字列。実端末で生成・残存未確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/native-elf.json"
   },
   {
     "type": "candidate_path",
     "value": "/data/local/tmp/minitouch.sock",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "限定的",
-    "context": "静的文字列。実端末で生成・残存未確認"
+    "context": "静的文字列。実端末で生成・残存未確認",
+    "observed_utc": "2026-12-03T09:11:39.806281+00:00",
+    "archive_source": "evidence/dxs-go.json"
   },
   {
     "type": "domain",
     "value": "dtefbcee[.]buttonapebaby[.]com",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "静的に確認、実端末未観測",
-    "context": "第2段の固定フォールバック候補。実際の接続先は未確認"
+    "context": "第2段の固定フォールバック候補。実際の接続先は未確認",
+    "observed_utc": "2026-12-03T09:46:43.698266+00:00",
+    "archive_source": "phase2/evidence/nauth-host.json"
   },
   {
     "type": "candidate_app_private_path",
     "value": "files/host_override.txt",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "静的に確認、実端末未観測",
-    "context": "ホスト上書き設定候補"
+    "context": "ホスト上書き設定候補",
+    "observed_utc": "2026-12-03T09:46:43.698266+00:00",
+    "archive_source": "phase2/NETWORK_ANALYSIS.md"
   },
   {
     "type": "candidate_app_private_path",
     "value": "shared_prefs/system_optimize.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "静的に確認、実端末未観測",
-    "context": "端末側状態ストア候補"
+    "context": "端末側状態ストア候補",
+    "observed_utc": "2026-12-03T09:46:43.698266+00:00",
+    "archive_source": "phase2/DXS_CONFIG_ANALYSIS.md"
   },
   {
     "type": "preference_key",
     "value": "dxs_manually_disabled",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "静的に確認、実端末未観測",
-    "context": "一部のDXS処理で参照する抑制状態"
+    "context": "一部のDXS処理で参照する抑制状態",
+    "observed_utc": "2026-12-03T09:46:43.698266+00:00",
+    "archive_source": "phase2/DXS_CONFIG_ANALYSIS.md"
   },
   {
     "type": "sha256",
     "value": "f874f8467a8e20732532ed5b19a289d6f35c68e9fc46f6e17d55a7bd82753eaa",
     "related_sha256": "f874f8467a8e20732532ed5b19a289d6f35c68e9fc46f6e17d55a7bd82753eaa",
     "confidence": "高",
-    "context": "assets/locateValues.json の同一性"
+    "context": "assets/locateValues.json の同一性",
+    "observed_utc": "2026-12-03T12:04:54.648986+00:00",
+    "archive_source": "phase4_core/evidence/resources.json"
   },
   {
     "type": "sha256",
     "value": "c1c317315bd6dff1309cfbf13481aab340285356dfe731b70eec8e1dbb902e47",
     "related_sha256": "c1c317315bd6dff1309cfbf13481aab340285356dfe731b70eec8e1dbb902e47",
     "confidence": "高",
-    "context": "assets/app_config.json の同一性"
+    "context": "assets/app_config.json の同一性",
+    "observed_utc": "2026-12-03T12:04:54.649066+00:00",
+    "archive_source": "phase4_core/evidence/resources.json"
   },
   {
     "type": "app-private-path",
     "value": "files/locateValues.json",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "表示判定辞書の私有コピー候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "表示判定辞書の私有コピー候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T12:04:54.649073+00:00",
+    "archive_source": "phase4_core/evidence/jni-resource-handoff.json"
   },
   {
     "type": "app-private-path",
     "value": "files/server_config.json",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "私有設定候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "私有設定候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T12:04:54.649076+00:00",
+    "archive_source": "phase3_ai/evidence/uwwy-native.json"
   },
   {
     "type": "app-private-path",
     "value": "shared_prefs/authorization.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "許可状態・一覧処理の記録候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "許可状態・一覧処理の記録候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T12:04:54.649078+00:00",
+    "archive_source": "phase4_core/evidence/dex-artifact-edges.json"
   },
   {
     "type": "app-private-path",
     "value": "shared_prefs/dxs_config.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "DXS設定候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "DXS設定候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T13:18:54.519066+00:00",
+    "archive_source": "phase5_final/config_analysis/PRIVATE_STORE_REFERENCES.json"
   },
   {
     "type": "app-private-path",
     "value": "shared_prefs/global_black_apps_prefs.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "DXS側ストア候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "DXS側ストア候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T13:18:54.519066+00:00",
+    "archive_source": "phase5_final/config_analysis/PRIVATE_STORE_REFERENCES.json"
   },
   {
     "type": "app-private-path",
     "value": "shared_prefs/server_overlay_state.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "表示関連状態候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "表示関連状態候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T13:18:54.519066+00:00",
+    "archive_source": "phase5_final/config_analysis/PRIVATE_STORE_REFERENCES.json"
   },
   {
     "type": "app-private-path",
     "value": "shared_prefs/inject_overlay_state.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "表示関連状態候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "表示関連状態候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T13:18:54.519066+00:00",
+    "archive_source": "phase5_final/config_analysis/PRIVATE_STORE_REFERENCES.json"
   },
   {
     "type": "app-private-path",
     "value": "shared_prefs/connection_block_state.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "接続関連状態候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "接続関連状態候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T13:18:54.519066+00:00",
+    "archive_source": "phase5_final/config_analysis/PRIVATE_STORE_REFERENCES.json"
   },
   {
     "type": "app-private-path",
     "value": "shared_prefs/data_upload_cache.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "データ引渡し関連キャッシュ候補。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "データ引渡し関連キャッシュ候補。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T13:18:54.519066+00:00",
+    "archive_source": "phase5_final/evidence/dex5-private-artifacts.json"
   },
   {
     "type": "app-private-path",
     "value": "shared_prefs/sms_sync_prefs.xml",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "SMS同期ストア候補。本文の保存は未確認。対象アプリ・ユーザー・署名・時刻と照合"
+    "context": "SMS同期ストア候補。本文の保存は未確認。対象アプリ・ユーザー・署名・時刻と照合",
+    "observed_utc": "2026-12-03T13:18:54.519066+00:00",
+    "archive_source": "phase5_final/evidence/dex5-private-artifacts.json"
   },
   {
     "type": "preference_key",
     "value": "last_sync_date",
     "related_sha256": "524112c65afa6313f761eded1ea94b054a4770aee10a62e08db27afe7784b214",
     "confidence": "条件付き",
-    "context": "sms_sync_prefs 内のキー。実値・単位・最終同期成功は未確認"
+    "context": "sms_sync_prefs 内のキー。実値・単位・最終同期成功は未確認",
+    "observed_utc": "2026-12-03T13:18:54.519066+00:00",
+    "archive_source": "phase5_final/evidence/dex5-private-artifacts.json"
   }
 ]
